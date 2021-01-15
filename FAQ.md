@@ -19,8 +19,7 @@ Box2D is developed on Windows using Visual C++.
 Planck.js is developed in JavaScript.
 Ports are also available for Flash, Java, C#, Python.
 
-Erin Catto maintains the C++ version, but provides no support for other languages.
-Planck.js is maintained by Ali Shakiba and community.
+Erin Catto maintains the C++ version, Planck.js is maintained by Ali Shakiba and community.
 Other languages are supported by the community and possibly by the authors of those ports.
 
 #### Who makes it?
