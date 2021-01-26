@@ -3,7 +3,7 @@ In this page testbed API and usage are explained.
 
 Please note that you don't need to use testbed to use Planck.js, you could render your world yourself or integration Planck.js with a rendering library, see [Rendering](./Rendering) page for more details.
 
-## Testbed API
+## API
 
 First you need to call planck.testbed and pass your code in a callback function.
 This will setup everything and will call your function asynchronously.
@@ -47,7 +47,7 @@ planck.testbed(function(testbed) {
 ```
 
 
-## Run
+## Usage
 
 There are three different way to run testbed scripts.
 
