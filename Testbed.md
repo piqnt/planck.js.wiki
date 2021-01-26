@@ -1,42 +1,64 @@
-Planck.js library does not include any rendering or graphics, however the repository includes _testbed_ which is used to run and visualize examples. In this page testbed API and usage are explained.
+Planck.js library does not include any rendering or graphics, however the project includes _testbed_ which can be used to run and visualize your world.
+In this page testbed API and usage are explained.
 
 Please note that you don't need to use testbed to use Planck.js, you could render your world yourself or integration Planck.js with a rendering library, see [Rendering](./Rendering) page for more details.
 
 ## Testbed API
 
+First you need to call planck.testbed and pass your code in a callback function.
+This will setup everything and will call your function asynchronously.
 ```js
-// first thing you need to do is calling planck.testbed and pass your code in a callback function
-// testbed will setup everything and will call your function asynchronously
 planck.testbed(function(testbed) {
-  // your function will be called with a testbed object
-  // use testbed to setup testbed
+});
+```
 
-  // set viewbox center and size
-  testbed.x = 0;
-  testbed.y = 0;
-  testbed.width = 30;
-  testbed.height = 20;
+Next you need to create a world and return it.
 
+```js
+planck.testbed(function(testbed) {
   // create a world
   var world = planck.World();
 
-  // rest of your code
   // make sure you return the world
   return world;
 });
 ```
 
-## Run Testbed Code
+Your function will be called with a testbed object, you can use it to setup testbed.
+
+```js
+planck.testbed(function(testbed) {
+  // set viewbox center and size
+  testbed.x = 0;
+  testbed.y = 0;
+  testbed.width = 30;
+  testbed.height = 20;
+});
+```
+
+You can add a game loop callback to testbed, it will be called in each frame.
+
+```js
+planck.testbed(function(testbed) {
+  testbed.step = function() {
+
+  };
+});
+```
+
+
+## Run
 
 There are three different way to run testbed scripts.
 
 #### 1. Space
 
-Space is an inline playground for Planck.js, it runs testbed scripts and you can use it to edit, run and share your code online. [Planck.js examples](https://piqnt.com/planck.js/) are hosted on Space. This is the easiest way to try and learn Planck.js.
+[Space](https://piqnt.com/space/) is an online playground for Planck.js, it is the easiest way to run testbed scripts.
+You can use it to edit, run and share your code online. [Planck.js examples](https://piqnt.com/planck.js/) are hosted on Space.
 
-#### 2. Add tesbed to your page
+#### 2. In a web page
 
-If you would like to run testbed directly simply add `planck-with-testbed.js` script to your HTML code and call `planck.testbed(callback)` with your code in callback. For example:
+If you like to run testbed directly simply add `planck-with-testbed.js` script to your page, and then call `planck.testbed(callback)` with your code in callback. For example:
 
 ```html
 <html><body>
@@ -49,8 +71,7 @@ If you would like to run testbed directly simply add `planck-with-testbed.js` sc
 </body></html>
 ```
 
-
-#### 3. Run testbed locally with live build
+#### 3. Local with live build
 
 You normally don't need to do this, however you can run examples and testbed locally with a live build. This is helpful if you would like to work on the library.
 
