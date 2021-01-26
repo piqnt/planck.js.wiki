@@ -9,6 +9,7 @@ First you need to call planck.testbed and pass your code in a callback function.
 This will setup everything and will call your function asynchronously.
 ```js
 planck.testbed(function(testbed) {
+  // your code
 });
 ```
 
@@ -41,7 +42,7 @@ You can add a game loop callback to testbed, it will be called in each frame.
 ```js
 planck.testbed(function(testbed) {
   testbed.step = function() {
-
+    // code to run in each game loop
   };
 });
 ```
@@ -49,7 +50,7 @@ planck.testbed(function(testbed) {
 
 ## Usage
 
-There are three different way to run testbed scripts.
+There are few different way to run testbed scripts.
 
 #### 1. Space
 
