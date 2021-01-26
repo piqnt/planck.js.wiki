@@ -6,9 +6,7 @@ To create a renderer or integrate with a rendering library all you need to do
 is call `world.step(timeStep)` in each frame, and then iterate over world entities to draw or update them.
 You may also want to listen to world events to remove objects which are removed from the world. For example:
 
-```html
-<script src="./path/to/planck.min.js"></script>
-<script>
+```js
   var world = planck.World();
 
   // rendering loop
@@ -28,7 +26,6 @@ You may also want to listen to world events to remove objects which are removed 
   world.on('remove-fixture', function(fixture) {
     // remove fixture from ui
   });
-</script>
 ```
 
 ### Pixels and Coordinate Systems
