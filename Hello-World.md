@@ -2,7 +2,7 @@
 
 ## Hello World
 
-In the distribution of Planck.js is a Hello World project. The program
+In the distribution of Planck.js is a [Hello World project](https://github.com/shakiba/planck.js/blob/master/HelloWorld.js). The program
 creates a large ground box and a small dynamic box. This code does not
 contain any graphics. All you will see is text output in the console of
 the box's position over time.
