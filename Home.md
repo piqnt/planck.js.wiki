@@ -161,7 +161,7 @@ Therefore, you may want to quickly skim this chapter before reading it
 closely.
 
 
-### Factories and Definitions
+## Factories and Definitions
 
 To create a Body or a Joint, you need to call the factory functions on World:
 
@@ -200,7 +200,7 @@ let fixture = body.createFixture(shape, density);
 ```
 
 
-### Implicit Destruction
+## Implicit Destruction
 
 Often when using Planck.js you will create and destroy many bodies, shapes,
 and joints. Managing these entities is somewhat automated by Planck.js. If
@@ -240,7 +240,7 @@ world.on('remove-joint', function(joint) {
 ```
 
 
-### User Data
+## User Data
 The `Fixture`, `Body`, and `Joint` classes allow you to attach user data
 as a void pointer. This is handy when you are examining Planck.js data
 structures and you want to determine how they relate to the objects in
@@ -295,6 +295,7 @@ Here are the current limitations:
 4. Continuous collision does not handle joints. So you may see joint stretching on fast moving objects.
 5. Planck.js uses the symplectic Euler integration scheme. It does not reproduce parabolic motion of projectiles and has only first-order accuracy. However it is fast and has good stability.
 6. Planck.js uses an iterative solver to provide real-time performance. You will not get precisely rigid collisions or pixel perfect accuracy. Increasing the iterations will improve accuracy.
+
 
 ## References
 - [Erin Catto's Publications](https://box2d.org/publications/)
