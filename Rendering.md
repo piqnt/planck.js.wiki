@@ -1,4 +1,4 @@
-## Rendering and Integration
+## Rendering and Simulation
 
 Planck.js core library does not include any graphics by default. For development and debugging you can use [Testbed](./Testbed) provided with the library. For production you can use an existing integration or create a new one.
 
