@@ -41,3 +41,8 @@ a small amount of code.
 If you use a conversion factor, you should try tweaking it globally to
 make sure nothing breaks. You can also try adjusting it to improve
 stability.
+
+## Planck.js Integration Project
+
+ - [notchris/phaser3-planck](https://github.com/notchris/phaser3-planck) Phaser 3 Planck.js Plugin by Chris McGrane
+ - [RealPeha/planck-renderer](https://github.com/RealPeha/planck-renderer)
