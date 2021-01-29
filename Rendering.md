@@ -42,7 +42,8 @@ If you use a conversion factor, you should try tweaking it globally to
 make sure nothing breaks. You can also try adjusting it to improve
 stability.
 
-## Planck.js Integration Project
+## Integration Projects
 
  - [notchris/phaser3-planck](https://github.com/notchris/phaser3-planck) Phaser 3 Planck.js Plugin by Chris McGrane
  - [RealPeha/planck-renderer](https://github.com/RealPeha/planck-renderer)
+ - [Phaser 3 with Planck.js](https://www.emanueleferonato.com/2019/10/12/use-box2d-physics-in-your-phaser-3-projects-with-planck-js-javascript-physics-engine/) by Emanuele Feronato
