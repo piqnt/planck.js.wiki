@@ -2,30 +2,38 @@
 
 Planck.js core library does not include any graphics by default. For development and debugging you can use [Testbed](./Testbed) provided with the library. For production you can use an existing integration or create a new one.
 
-To create a renderer or integrate with a rendering library all you need to do 
-is call `world.step(timeStep)` in each frame, and then iterate over world entities to draw or update them.
-You may also want to listen to world events to remove objects which are removed from the world. For example:
+To create a renderer or integrate with a rendering library you need to advance simulation by calling `world.step(timeStep)` in each frame, and then iterate over world entities to draw or update them.
+You may also want to listen to world events to remove objects which are removed from the world.
 
 ```js
   var world = planck.World();
 
-  // rendering loop
-  (function loop() {
-    // in each frame call world.step(timeStep) with fixed timeStep
-    world.step(1 / 60);
-    // iterate over bodies and fixtures
+  // Rendering function
+  function render() {
+    // Iterate over bodies and fixtures
     for (var body = world.getBodyList(); body; body = body.getNext()) {
       for (var fixture = body.getFixtureList(); fixture; fixture = fixture.getNext()) {
-        // draw or update fixture
+        // Draw or update fixture
       }
     }
-    // request a new frame
-    window.requestAnimationFrame(loop);
-  })();
+  }
 
+  // Fixture removal listener
   world.on('remove-fixture', function(fixture) {
-    // remove fixture from ui
+    // Remove fixture from UI if required
   });
+
+  // Game loop
+  function loop() {
+    // In each frame call world.step with fixed timeStep
+    world.step(1 / 60);
+
+    // Request a new frame
+    window.requestAnimationFrame(loop);
+  };
+
+  // Start game loop
+  loop();
 ```
 
 ### Pixels and Coordinate Systems
