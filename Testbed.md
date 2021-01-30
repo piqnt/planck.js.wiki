@@ -5,10 +5,12 @@ Please note that you don't need testbed to use Planck.js library in your applica
 ## API
 
 First you need to call planck.testbed and pass your code in a callback function.
-This will setup everything and will call your function asynchronously with a testbed instance.
+This will setup everything and will call your function asynchronously.
+Your function is called with a testbed instance, you can use it to setup testbed. 
+
 ```js
 planck.testbed(function(testbed) {
-  // your code
+  // Your code
 });
 ```
 
@@ -16,23 +18,27 @@ Next you need to create a world and return it.
 
 ```js
 planck.testbed(function(testbed) {
-  // create a world
+  // Create a world
   var world = planck.World();
 
-  // make sure you return the world
+  // Make sure you return the world
   return world;
 });
 ```
 
 #### Camera viewbox
 
-Your function is called with a testbed instance, you can use it to setup testbed. For example you can set up camera.
+To set up camera, you need to set center and dimensions of viewbox.
+Testbed will calculate and set rendering scale and offset according to those number. 
 
 ```js
 planck.testbed(function(testbed) {
-  // set camera center and size
+
+  // Viewbox center and size
   testbed.x = 0;
   testbed.y = 0;
+
+  // Viewbox size
   testbed.width = 30;
   testbed.height = 20;
 });
@@ -45,12 +51,12 @@ Testbed has two methods to print information on screen, `info` and `status`.
 ```js
 planck.testbed(function(testbed) {
 
-  // Use info() to show print some text on screen
+  // Use info() to print some text on screen
   testbed.info('Use arrow keys to move player');
 
   testbed.step = function() {
     // Use status() to print key-values
-    // testbed will retain value of keys until they are changed
+    // Testbed will retain value of keys until they are changed
     testbed.status('score', score);
     testbed.status('time', time);
   };
@@ -71,7 +77,7 @@ planck.testbed(function(testbed) {
 
 #### Space visual-editor
 
-If you use testbed in Space, you can draw the world using the visual-editor and use it in your code. In addition you can assign id to objects (bodies, fixtures, and joints) and in your code query for them using `findOne` methods. If an object is not found `findOne` will return null, so make sure your code handles null properly.
+When you use Space, you can draw the world using the visual-editor and use it in your testbed code. In addition, in the visual-editor you can assign id to objects (bodies, fixtures, and joints) and then in your code query for them using `findOne` method. If an object is not found `findOne` will return null, so make sure your code handles null properly.
 
 ```js
 planck.testbed(function(testbed) {
@@ -93,18 +99,18 @@ There are few different way to run testbed scripts.
 
 #### 1. Space
 
-[Space](https://piqnt.com/space/) is an online playground for Planck.js, it is the easiest way to run testbed scripts. You can edit, run and share your physics code right-away in the Space! [Planck.js examples](https://piqnt.com/planck.js/) are hosted on Space.
+[Space](https://piqnt.com/space/) is an online playground for Planck.js, it is the easiest way to run testbed scripts. You can quickly edit, run and share your physics code in the Space! [Planck.js examples](https://piqnt.com/planck.js/) are hosted on Space.
 
 #### 2. In a web page
 
-If you like to run testbed directly simply add `planck-with-testbed.js` script to your page, and then call `planck.testbed(callback)` with your code in callback. For example:
+If you like to run testbed directly simply add `planck-with-testbed.js` script to your page.
 
 ```html
 <html><body>
   <script src="//cdn.jsdelivr.net/npm/planck-js@latest/dist/planck-with-testbed.js"></script>
   <script>
     planck.testbed(function(testbed) {
-      // your testbed code
+      // Your testbed code
     });
   </script>
 </body></html>
