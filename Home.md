@@ -301,6 +301,3 @@ Here are the current limitations:
 - [Erin Catto's Publications](https://box2d.org/publications/)
 - Collision Detection in Interactive 3D Environments, Gino van den Bergen, 2004
 - Real-Time Collision Detection, Christer Ericson, 2005
-- [dyn4j Blog Posts](http://www.dyn4j.org/category/gamedev/) by William Bittle
-- [Solving Rigid Body Contacts](http://www.richardtonge.com/presentations/Tonge-2012-GDC-solvingRigidBodyContacts.pdf) by Richard Tonge (slides)
-
