@@ -1,12 +1,11 @@
-Planck.js library does not include any rendering or graphics, however the project includes _testbed_ which can be used to run and visualize your world.
-In this page testbed API and usage are explained.
+Planck.js library does not include any rendering or graphics, however the project includes _testbed_ which can be used to run and visualize your world. In this page testbed API and usage are explained.
 
-Please note that you don't need to use testbed to use Planck.js, you could render your world yourself or integration Planck.js with a rendering library, see [Rendering](./Rendering) page for more details.
+Please note that you don't need testbed to use Planck.js, you can run simulation and render world yourself or integrate Planck.js with a rendering library, see [Rendering](./Rendering) page for more details.
 
 ## API
 
 First you need to call planck.testbed and pass your code in a callback function.
-This will setup everything and will call your function asynchronously.
+This will setup everything and will call your function asynchronously with a testbed instance.
 ```js
 planck.testbed(function(testbed) {
   // your code
@@ -25,17 +24,40 @@ planck.testbed(function(testbed) {
 });
 ```
 
-Your function will be called with a testbed object, you can use it to setup testbed.
+#### Camera viewbox
+
+Your function is called with a testbed instance, you can use it to setup testbed. For example you can set up camera.
 
 ```js
 planck.testbed(function(testbed) {
-  // set viewbox center and size
+  // set camera center and size
   testbed.x = 0;
   testbed.y = 0;
   testbed.width = 30;
   testbed.height = 20;
 });
 ```
+
+#### Print information
+
+Testbed has two methods to print information on screen, `info` and `status`.
+
+```js
+planck.testbed(function(testbed) {
+
+  // Use info() to show print some text on screen
+  testbed.info('Use arrow keys to move player');
+
+  testbed.step = function() {
+    // Use status() to print key-values
+    // testbed will retain value of keys until they are changed
+    testbed.status('score', score);
+    testbed.status('time', time);
+  };
+});
+```
+
+#### Game-loop callback
 
 You can add a game loop callback to testbed, it will be called in each frame.
 
@@ -47,6 +69,23 @@ planck.testbed(function(testbed) {
 });
 ```
 
+#### Space visual-editor
+
+If you use testbed in Space, you can draw the world using the visual-editor and use it in your code. In addition you can assign id to objects (bodies, fixtures, and joints) and in your code query for them using `findOne` methods. If an object is not found `findOne` will return null, so make sure your code handles null properly.
+
+```js
+planck.testbed(function(testbed) {
+  var world = testbed.world;
+  world.setGravity(planck.Vec2(0, -8.9));
+
+  var car = testbed.findOne('body#car');
+  if (car === null) {
+    testbed.info('Car not found, call 911!');
+    return;
+  }
+  car.setLinearVelocity(planck.Vec2(15.0, -5.0));
+});
+```
 
 ## Usage
 
@@ -54,8 +93,7 @@ There are few different way to run testbed scripts.
 
 #### 1. Space
 
-[Space](https://piqnt.com/space/) is an online playground for Planck.js, it is the easiest way to run testbed scripts.
-You can use it to edit, run and share your code online. [Planck.js examples](https://piqnt.com/planck.js/) are hosted on Space.
+[Space](https://piqnt.com/space/) is an online playground for Planck.js, it is the easiest way to run testbed scripts. You can edit, run and share your physics code right-away in the Space! [Planck.js examples](https://piqnt.com/planck.js/) are hosted on Space.
 
 #### 2. In a web page
 
