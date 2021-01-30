@@ -1,6 +1,6 @@
-Planck.js library does not include any rendering or graphics, however the project includes _testbed_ which can be used to run and visualize your world. In this page testbed API and usage are explained.
+Planck.js project includes a _testbed_ application which can be used to run and visualize the game physics. In this page testbed API and usage are explained.
 
-Please note that you don't need testbed to use Planck.js, you can run simulation and render world yourself or integrate Planck.js with a rendering library, see [Rendering](./Rendering) page for more details.
+Please note that you don't need testbed to use Planck.js library in your application, you can run simulation and render world yourself or integrate Planck.js with a rendering library (see [Rendering](./Rendering) for more details). Testbed is useful to get started with the library, and develop and debug physics code.
 
 ## API
 
