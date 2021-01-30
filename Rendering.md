@@ -30,7 +30,7 @@ You may also want to listen to world events to remove objects which are removed 
 
     // Request a new frame
     window.requestAnimationFrame(loop);
-  };
+  }
 
   // Start game loop
   loop();
