@@ -24,7 +24,7 @@ first JavaScript programming project!
 
 #### Scope
 This manual covers the majority of the Planck.js API. However, not every
-aspect is covered. Please look at the examples included
+aspect is covered. Please look at the [examples](https://piqnt.com/planck.js/) included
 with Planck.js to learn more.
 
 ## Core Concepts
