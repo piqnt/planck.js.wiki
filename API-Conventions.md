@@ -1,3 +1,5 @@
+>_This document is ported from [Box2D documentation](https://box2d.org/documentation/) with modification for Planck.js with permission from Erin Catto._
+
 ## Factories and Definitions
 
 To create a Body or a Joint, you need to call the factory functions on World:
