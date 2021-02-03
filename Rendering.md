@@ -1,9 +1,12 @@
 ## Rendering and Simulation
 
-Planck.js core library does not include any graphics by default. For development and debugging you can use [Testbed](./Testbed) provided with the library. For production you can use an existing integration or create a new one.
+Planck.js library does not include any graphics by default. For development and debugging you can use [Testbed](./Testbed) provided with the library. For production you can use an existing integration or create a new one.
 
-To create a renderer or integrate with a rendering library you need to advance simulation by calling `world.step(timeStep)` in each frame, and then iterate over world entities to draw or update them.
-You may also want to listen to world events to remove objects which are removed from the world.
+To create a renderer or integrate with a rendering library you need to:
+- Advance physics simulation by calling `world.step(timeStep)` in each frame
+- Iterate over world entities to draw or update them
+- Optionally listen to world events for objects which are removed simulation and remove them from rendering
+
 
 ```js
   var world = planck.World();
