@@ -10,11 +10,11 @@ You can start from [Overview](./Overview) section, other sections are available 
 ### Run your code and explore examples
 
 Planck.js library is physics simulation and doesn't render anything itself.
-However, for learning, development and debugging you can use Planck.js testbed to run simulation and visualize your world.
+However, for learning, development and debugging you can use Planck.js testbed. Testbed runs simulation and visualize your world.
 
 There are different ways to run testbed code, the easiest way is [Space](https://piqnt.com/space/)―Space is an online playground for Planck.js. You can browse [examples](https://piqnt.com/planck.js/) and edit them, or create new ones. See [Testbed](./Testbed) section to learn more about testbed API and usage.
 
-For production you can use an existing integration or renderer, or create a new one. See [Rendering](./Rendering) for more information.
+For production you can create or use an existing integration or renderer. See [Rendering](./Rendering) for more information.
 
 
 ### Explore the API
@@ -24,7 +24,7 @@ For production you can use an existing integration or renderer, or create a new 
 
 ### Online resources and advanced usage
 
-After learning Planck.js basics and how to run your code, you can use plenty of Box2D resources available online to learn advanced topics.
+After learning Planck.js basics and how to run your code, there are plenty of Box2D resources available online to learn advanced topics. Here are few great examples:
 
 - [iforce2d](https://www.iforce2d.net/b2dtut/) - A collection of helpful Box2D tutorials  
 - Box2D [tutorials](https://www.emanueleferonato.com/category/box2d/) by Emanuele Feronato  
@@ -32,7 +32,8 @@ After learning Planck.js basics and how to run your code, you can use plenty of 
 
 ### Physics engine algorithms
 
-If are interested in understanding algorithms used in Box2D/Planck.js following resources are helpful.
+If are interested in learning about algorithms used in Box2D/Planck.js following resources are helpful.
+However this is not needed for using the library.
 
 - [Erin Catto's Publications](https://box2d.org/publications/)  
 - Collision Detection in Interactive 3D Environments, Gino van den Bergen, 2004  
