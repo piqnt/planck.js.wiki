@@ -3,7 +3,7 @@
 ### Learning the basics
 
 Planck.js user manual is ported from Box2D with updates for JavaScript, it is the best place to start learning Planck.js.
-It will help you learn the basics, which is first step for using Planck.js in your games.
+It will help you learn the basics, which is first step for using Planck.js in your project.
 
 You can start from [Overview](./Overview) section, or select another sections from the sidebar menu.
 
@@ -14,11 +14,10 @@ Planck.js library is physics simulation and doesn't render anything itself.
 However, for learning, development and debugging you can use Planck.js testbed.
 Testbed runs simulation and visualizes your world.
 
-There are different ways to run testbed code, the easiest way is [Space](https://piqnt.com/space/)―Space is an online playground for Planck.js.
-You can explore [examples](https://piqnt.com/planck.js/) and edit them, or create new ones.
+There are different ways to run testbed code, the easiest way is [Space](https://piqnt.com/space/). Space is an online playground for Planck.js, you can explore [examples](https://piqnt.com/planck.js/), edit them, or create new ones.
 See [Testbed](./Testbed) section to learn more about testbed API and usage.
 
-For production you can create or use an existing integration or renderer.
+For production you can create, or use an existing integration or renderer.
 See [Rendering](./Rendering) for more information about rendering and integration.
 
 
