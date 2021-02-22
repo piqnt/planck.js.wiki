@@ -2,8 +2,7 @@
 
 ### Learning the basics
 
-Planck.js user manual is ported from Box2D with updates for JavaScript, it is the best place to start learning Planck.js.
-It will help you learn the basics, which is first step in using Planck.js in your project.
+Planck.js user manual is ported from Box2D with updates for JavaScript. It is the best place to start and learn the basics. It is first step in using Planck.js in your project.
 
 You can start from [Overview](./Overview) section, or select another sections from the sidebar menu.
 
