@@ -4,7 +4,7 @@
 
 Planck.js user manual is ported from Box2D with updates for JavaScript. It is the best place to start and learn the basics.
 
-You can start from [Overview](./Overview) section, or select another sections from the sidebar menu.
+You can start from [Overview](./Overview) section, or select other sections from the sidebar menu.
 
 
 ### Run your code and explore examples
