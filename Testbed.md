@@ -1,6 +1,6 @@
-Planck.js project includes a _testbed_ application which can be used to run and visualize the game physics. In this page testbed API and usage are explained.
+Testbed runs and renders Planck.js examples. It is useful to get started with Planck.js, and develop and debug physics code.
 
-Please note that you don't need testbed to use Planck.js library in your application. You can run simulation and render world yourself, or integrate Planck.js with a rendering library (see [Rendering](./Rendering) for more details). Testbed is useful to get started with the library, and develop and debug physics code.
+Testbed is not required to use Planck.js library, you can run and render physics world directly, or integrate Planck.js with a rendering library (see [Rendering](https://github.com/shakiba/planck.js/wiki/Rendering) for more details).
 
 ## API
 
@@ -10,7 +10,7 @@ Your function is called with a testbed instance, you can use it to setup testbed
 
 ```js
 planck.testbed(function(testbed) {
-  // Your code
+  // Your testbed code
 });
 ```
 
@@ -95,19 +95,22 @@ planck.testbed(function(testbed) {
 
 ## Usage
 
-There are few different way to run testbed scripts.
+There are a few different way to run Testbed.
 
-#### 1. Space
+#### Space
 
-[Space](https://piqnt.com/space/) is an online playground for Planck.js, it is the easiest way to run testbed scripts. You can quickly edit, run and share your physics code in the Space! [Planck.js examples](https://piqnt.com/planck.js/) are hosted on Space.
+[Space](https://piqnt.com/space/) is an online playground for Planck.js, it is the easiest way to run Testbed scripts.
+You can quickly edit, run and share your physics code in the Space!
+[Planck.js examples](https://piqnt.com/planck.js/) are hosted on Space.
 
-#### 2. In a web page
+#### CDN
 
-If you like to run testbed directly simply add `planck-with-testbed.js` script to your page.
+Testbed is available on [jsDelivr](https://www.jsdelivr.com/package/npm/planck) and [cdnjs](https://cdnjs.com/libraries/planck). 
+You can simply add `planck-with-testbed.js` to your page and use it.
 
 ```html
 <html><body>
-  <script src="//cdn.jsdelivr.net/npm/planck-js@latest/dist/planck-with-testbed.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/planck@latest/dist/planck-with-testbed.min.js"></script>
   <script>
     planck.testbed(function(testbed) {
       // Your testbed code
@@ -116,11 +119,27 @@ If you like to run testbed directly simply add `planck-with-testbed.js` script t
 </body></html>
 ```
 
-#### 3. Local with live build
+#### NPM
+
+Install npm package.
+```sh
+npm install planck
+```
+
+Import it in your code.
+```js
+import * as planck from 'planck/dist/planck-with-testbed';
+
+planck.testbed(function() {
+  // Your testbed code
+});
+```
+
+#### Development
 
 You normally don't need to do this, however you can run examples and testbed locally with a live build. This is helpful if you would like to work on the library.
 
-1. Install `git` and `npm`, and clone or download this repository
+1. Install `git` and `npm`, and clone (or download) this repository
 
 1. Install npm dependencies:
 
