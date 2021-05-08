@@ -130,7 +130,7 @@ let v1 = Vec2(1, 0.25);
 let v2 = Vec2(0, 0);
 let v3 = Vec2(-1.7, 0.4);
 
-let edge = planck.Edge(v1, v2).setPrev(v0).setNext(v3);
+let edge = planck.Edge(v1, v2).setPrevVertex(v0).setNextVertex(v3);
 ```
 
 In general stitching edges together this way is a bit wasteful and
@@ -221,18 +221,20 @@ only check a single edge at a time.
 ```js
 let transform = Transfrom.identity();
 
-RayCastInput input;
-input.p1.set(0, 0);
-input.p2.set(1, 0);
+let input = {}; // RayCastInput
+input.p1 = Vec2(0, 0);
+input.p2 = Vec2(1, 0);
 input.maxFraction = 1;
-int32 childIndex = 0;
+let childIndex = 0;
 
-RayCastOutput output;
-let hit = shape.RayCast(&output, input, transform, childIndex);
+let output = {}; // RayCastOutput
+let hit = shape.RayCast(output, input, transform, childIndex);
 
 if (hit) {
-  Vec2 hitPoint = input.p1 + output.fraction * (input.p2 -- input.p1);
-  ...
+  let hitPoint = Vec2.add(
+    Vec2.mul(1 - output.fraction, input.p1),
+    Vec2.mul(output.fraction, input.p2)
+  );
 }
 ```
 
