@@ -2,7 +2,7 @@
 
 ### Learning the basics
 
-Planck.js user manual is ported from Box2D with updates for JavaScript. It is the best place to start and learn the basics.
+Planck.js user manual is ported from Box2D with updates for JavaScript. This user manual is the best place to start and learn the basics.
 
 You can start from [Overview](./Overview) section, or select other sections from the sidebar menu.
 
@@ -10,11 +10,9 @@ You can start from [Overview](./Overview) section, or select other sections from
 ### Run your code and explore examples
 
 Planck.js library is physics simulation and doesn't render anything itself.
-However, for learning, development and debugging you can use Planck.js testbed.
+However, for learning, development and debugging you can use Testbed.
 Testbed runs physics simulation and visualizes your world.
-
-There are different ways to run testbed code, the easiest way is [Space](https://piqnt.com/space/). Space is an online playground for Planck.js, you can explore [examples](https://piqnt.com/planck.js/), edit them, or create new ones.
-See [Testbed](./Testbed) section to learn more about testbed API and usage.
+See [Testbed](./Testbed) section to learn more about Testbed API and usage.
 
 For production you can create, or use an existing integration or renderer.
 See [Rendering](./Rendering) for more information about rendering and integration.
@@ -22,7 +20,7 @@ See [Rendering](./Rendering) for more information about rendering and integratio
 
 ### Explore the API
 
-[API Doc](https://github.com/shakiba/planck.js/tree/master/docs/api) includes list of classes and methods exported from TypeScript definition files. This is helpful if you need to find out what classes/methods are available. 
+[API Doc](https://github.com/shakiba/planck.js/tree/master/docs/api) includes list of classes and methods with documentation. API Doc is helpful if you need to see what classes and methods are available and what they do, however to learn how to use the library you need to learn the basics first.
 
 
 ### Online resources and advanced usage
