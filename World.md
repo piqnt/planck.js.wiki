@@ -70,7 +70,7 @@ For example, this code wakes up all the bodies in the world:
 
 ```js
 for (let b = myWorld.getBodyList(); b; b = b.getNext()) {
-  b.aetAwake(true);
+  b.setAwake(true);
 }
 ```
 
