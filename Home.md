@@ -32,5 +32,9 @@
  - [Walking Robot](https://neuro-ts.vercel.app/walk) [Source](https://github.com/suhdonghwi/neuro-ts/)
 
 #### Development Tools and Applications
+ - [notchris/phaser3-planck](https://github.com/notchris/phaser3-planck) Phaser 3 Planck.js Plugin by Chris McGrane
+ - [Phaser 3 with Planck.js](https://www.emanueleferonato.com/2019/10/12/use-box2d-physics-in-your-phaser-3-projects-with-planck-js-javascript-physics-engine/) by Emanuele Feronato
+- [P5.js integration](https://sites.google.com/site/professorcookga/planck-box2d-physics-for-javascript-p5)
+- [RealPeha/planck-renderer](https://github.com/RealPeha/planck-renderer) 
+- [P5Play](https://p5play.org/) is a library for P5.js which includes Planck.js integration.
 - [Modd.io](https://www.modd.io/)
-- [p5play.org](https://p5play.org/)
