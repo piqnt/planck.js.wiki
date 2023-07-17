@@ -1,0 +1,1 @@
+Moved to [home page](./Home)
