@@ -30,6 +30,7 @@
  - [Neuroevolution Bots](https://twitter.com/mishig25/status/1077672181503590400) by Mishig Davaadorj
  - [Bubble Treemaps](https://github.com/grtlr/bubble-treemaps)
  - [Walking Robot](https://neuro-ts.vercel.app/walk) [Source](https://github.com/suhdonghwi/neuro-ts/)
+ - [Game of Intelligent Design](https://serotonin.ai/?c=allDressed)
 
 #### Development Tools and Applications
  - [notchris/phaser3-planck](https://github.com/notchris/phaser3-planck) Phaser 3 Planck.js Plugin by Chris McGrane
