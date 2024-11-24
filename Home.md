@@ -39,3 +39,4 @@
 - [RealPeha/planck-renderer](https://github.com/RealPeha/planck-renderer) 
 - [P5Play](https://p5play.org/) is a library for P5.js which includes Planck.js integration.
 - [Modd.io](https://www.modd.io/)
+- [KaPlanck](https://github.com/KeSuave/KaPlanck) - Physics extension for KaPlay
