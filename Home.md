@@ -5,6 +5,8 @@
 - [Rope](https://one.fserb.com/rope/) ([source](https://github.com/fserb/one/blob/master/src/rope.js)) by Fernando Serboncini
 - [I have to flap](https://ihavetoflap.web.app/) by Elias Ku
 - [Hoverator](https://vgel.me/hoverator/) by Jonathon Vogel
+- [Styscraper](https://vole.wtf/styscraper/) by Matt Round
+- [Stacking Things](https://byronknoll.com/stacking.html) by Byron Knoll
 - [Tilt (Pinball)](https://pinball-six.vercel.app/) by Burak Kuyucaklı
 - [Totem Destroyer](https://www.emanueleferonato.com/2021/03/13/build-a-html5-game-like-old-flash-glory-totem-destroyer-using-phaser-and-planck-js-physics-engine/) by Emanuele Feronato
 - [Pancake Tower](https://pancake-tower.netlify.app/) by Aloysius Kieth
