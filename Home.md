@@ -33,6 +33,7 @@
  - [Neuroevolution Bots](https://twitter.com/mishig25/status/1077672181503590400) by Mishig Davaadorj
  - [Bubble Treemaps](https://github.com/grtlr/bubble-treemaps)
  - [Walking Robot](https://neuro-ts.vercel.app/walk) [Source](https://github.com/suhdonghwi/neuro-ts/)
+ - [2D Evolution Racer](https://takabosoft.github.io/2d-evolution-racer/)
  - [Game of Intelligent Design](https://serotonin.ai/?c=allDressed)
 
 #### Development Tools and Integration
