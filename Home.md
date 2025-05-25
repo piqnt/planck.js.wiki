@@ -35,11 +35,11 @@
  - [Walking Robot](https://neuro-ts.vercel.app/walk) [Source](https://github.com/suhdonghwi/neuro-ts/)
  - [Game of Intelligent Design](https://serotonin.ai/?c=allDressed)
 
-#### Development Tools and Applications
+#### Development Tools and Integration
  - [notchris/phaser3-planck](https://github.com/notchris/phaser3-planck) Phaser 3 Planck.js Plugin by Chris McGrane
  - [Phaser 3 with Planck.js](https://www.emanueleferonato.com/2019/10/12/use-box2d-physics-in-your-phaser-3-projects-with-planck-js-javascript-physics-engine/) by Emanuele Feronato
+- [P5Play](https://p5play.org/) - A game engine based on P5.js and Planck.js
 - [P5.js integration](https://sites.google.com/site/professorcookga/planck-box2d-physics-for-javascript-p5)
-- [RealPeha/planck-renderer](https://github.com/RealPeha/planck-renderer) 
-- [P5Play](https://p5play.org/) is a library for P5.js which includes Planck.js integration.
-- [Modd.io](https://www.modd.io/)
+- [Modd.io](https://www.modd.io/) - Online io game editor
 - [KaPlanck](https://github.com/KeSuave/KaPlanck) - Physics extension for KaPlay
+- [RealPeha/planck-renderer](https://github.com/RealPeha/planck-renderer) 
