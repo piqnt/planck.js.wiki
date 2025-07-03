@@ -18,6 +18,7 @@
 - [Coined](https://coined--parameterized.repl.co/) ([source](https://repl.it/talk/challenge/Coined/13314))
 - [Zzzone!](https://www.engehausen.de/jan/zzz.html) ([source](https://github.com/smurf667/zzzone)) by Jan Engehausen
 - [Star Fly](https://fxplayground.herokuapp.com/) by Kal Torak
+- [Astro](https://astro.64f.de/) by André Furchner
 
 #### Dynamic Visualization
  - [Fall / Fill](https://twitter.com/jezzamonn/status/1246212104593403905) by Jez Swanson
