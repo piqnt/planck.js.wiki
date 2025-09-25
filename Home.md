@@ -6,6 +6,7 @@
 - 🌟 [I have to flap](https://ihavetoflap.web.app/) by Elias Ku
 - 🌟 [Astray 2](https://wwwtyro.github.io/astray-2/) ([source](https://github.com/wwwtyro/astray-2)) by Rye Terrell
 - 🌟 [Hoverator](https://vgel.me/hoverator/) by Jonathon Vogel
+- 🌟 [Sun Golf](https://redgem.games/sungolf/) by Andy Wilsonuk
 - [Stacking Things](https://byronknoll.com/stacking.html) by Byron Knoll
 - [Tilt (Pinball)](https://pinball-six.vercel.app/) by Burak Kuyucaklı
 - [Totem Destroyer](https://www.emanueleferonato.com/2021/03/13/build-a-html5-game-like-old-flash-glory-totem-destroyer-using-phaser-and-planck-js-physics-engine/) by Emanuele Feronato
