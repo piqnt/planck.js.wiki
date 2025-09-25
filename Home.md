@@ -7,18 +7,17 @@
 - 🌟 [Astray 2](https://wwwtyro.github.io/astray-2/) ([source](https://github.com/wwwtyro/astray-2)) by Rye Terrell
 - 🌟 [Hoverator](https://vgel.me/hoverator/) by Jonathon Vogel
 - 🌟 [Sun Golf](https://redgem.games/sungolf/) by Andy Wilsonuk
+- 🌟 [Watermelon](https://emanueleferonato.com/wp-content/uploads/2024/03/watermelon/) ([tuotorial](https://emanueleferonato.com/2024/01/26/build-a-html5-game-like-watermelon-game-using-phaser-and-box2d-powered-by-planck-js-step-1-the-basic-game-mechanics/)) by Emanuele Feronato
+- 🌟 [Comeback](http://romainclement.eu/Comeback/) by Romain Clément
 - [Stacking Things](https://byronknoll.com/stacking.html) by Byron Knoll
 - [Tilt (Pinball)](https://pinball-six.vercel.app/) by Burak Kuyucaklı
 - [Totem Destroyer](https://www.emanueleferonato.com/2021/03/13/build-a-html5-game-like-old-flash-glory-totem-destroyer-using-phaser-and-planck-js-physics-engine/) by Emanuele Feronato
 - [Pancake Tower](https://pancake-tower.netlify.app/) by Aloysius Kieth
 - [Acolyte Fight](https://acolytefight.io/)
-- [Comeback](http://romainclement.eu/Comeback/) by Romain Clément
 - [Nitro Clash](http://nitroclash.io/)
 - [Space Rage 2](https://space-rage-2-bad-prospects-dev.netlify.app/) by Hendrik Mans
 - Air Hockey ([source](https://github.com/Steveeeie/webgl-air-hockey-server)) by Steve Meredith
-- [Coined](https://coined--parameterized.repl.co/) ([source](https://repl.it/talk/challenge/Coined/13314))
 - [Zzzone!](https://www.engehausen.de/jan/zzz.html) ([source](https://github.com/smurf667/zzzone)) by Jan Engehausen
-- [Star Fly](https://fxplayground.herokuapp.com/) by Kal Torak
 - [Astro](https://astro.64f.de/) ([source](https://github.com/FoxelFox/astro-stream)) by André Furchner
 
 #### Dynamic Visualization
