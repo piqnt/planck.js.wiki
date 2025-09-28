@@ -3,6 +3,7 @@
 #### Games
 - 🌟 [Styscraper](https://vole.wtf/styscraper/) by Matt Round
 - 🌟 [Rope](https://one.fserb.com/rope/) ([source](https://github.com/fserb/one/blob/master/src/rope.js)) by Fernando Serboncini
+- 🌟 [Ragdoll Pinball](https://article19.com/client/ag/ragdoll-pinball/) by Article 19, Robert Gordon
 - 🌟 [I have to flap](https://ihavetoflap.web.app/) by Elias Ku
 - 🌟 [Astray 2](https://wwwtyro.github.io/astray-2/) ([source](https://github.com/wwwtyro/astray-2)) by Rye Terrell
 - 🌟 [Hoverator](https://vgel.me/hoverator/) by Jonathon Vogel
