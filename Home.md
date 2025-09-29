@@ -7,8 +7,9 @@
 - 🌟 [I have to flap](https://ihavetoflap.web.app/) by Elias Ku
 - 🌟 [Astray 2](https://wwwtyro.github.io/astray-2/) ([source](https://github.com/wwwtyro/astray-2)) by Rye Terrell
 - 🌟 [Hoverator](https://vgel.me/hoverator/) by Jonathon Vogel
-- 🌟 [Sun Golf](https://redgem.games/sungolf/) by Andy Wilsonuk
+- 🌟 [Sun Golf](https://redgem.games/sungolf/) ([source](https://github.com/andywilsonuk/sungolf)) by Andy Wilsonuk
 - 🌟 [Watermelon](https://emanueleferonato.com/wp-content/uploads/2024/03/watermelon/) ([tuotorial](https://emanueleferonato.com/2024/01/26/build-a-html5-game-like-watermelon-game-using-phaser-and-box2d-powered-by-planck-js-step-1-the-basic-game-mechanics/)) by Emanuele Feronato
+- 🌟 [Teeter Up](https://emanueleferonato.com/wp-content/uploads/2024/04/teeter2/) ([tuotorial](https://emanueleferonato.com/tag/teeter-up/)) by Emanuele Feronato
 - 🌟 [Comeback](http://romainclement.eu/Comeback/) by Romain Clément
 - [Stacking Things](https://byronknoll.com/stacking.html) by Byron Knoll
 - [Tilt (Pinball)](https://pinball-six.vercel.app/) by Burak Kuyucaklı
