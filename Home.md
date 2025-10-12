@@ -33,6 +33,7 @@
  - [Handle](https://twitter.com/marurur/status/1240141036606947329) by Ichiro Maruta
  - [Q-Learning Ragdoll](https://codepen.io/mikkokam/pen/EGEjYe) by Mikko Kämäräinen
  - [Walking EA](https://matsemann.github.io/walkingea/) by Mats Krüger Svensson
+ - [NeuroCars](https://jacob-hanson.com/neurocars/) by Jacob Hanson
  - [Neuroevolution Bots](https://twitter.com/mishig25/status/1077672181503590400) by Mishig Davaadorj
  - [Bubble Treemaps](https://github.com/grtlr/bubble-treemaps)
  - [Walking Robot](https://neuro-ts.vercel.app/walk) [Source](https://github.com/suhdonghwi/neuro-ts/)
