@@ -16,6 +16,7 @@
 - [Totem Destroyer](https://www.emanueleferonato.com/2021/03/13/build-a-html5-game-like-old-flash-glory-totem-destroyer-using-phaser-and-planck-js-physics-engine/) by Emanuele Feronato
 - [Acolyte Fight](https://acolytefight.io/) - Multiplayer io soccer game
 - [Nitro Clash](http://nitroclash.io/) - Multiplayer io game
+- [MazeBall](https://t0ny4.github.io/MazeBall/) ([source](https://github.com/t0ny4/MazeBall))
 - [Space Rage 2](https://space-rage-2-bad-prospects-dev.netlify.app/) by Hendrik Mans
 - [Zzzone!](https://www.engehausen.de/jan/zzz.html) ([source](https://github.com/smurf667/zzzone)) by Jan Engehausen
 - [Astro](https://astro.64f.de/) ([source](https://github.com/FoxelFox/astro-stream)) by André Furchner
